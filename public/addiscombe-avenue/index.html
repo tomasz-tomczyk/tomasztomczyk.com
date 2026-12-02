@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2A Addiscombe Avenue: comment by 18 December</title>
+<meta name="description" content="A new application, 26/03124/OUT, would turn the whole plot at 2A Addiscombe Avenue into shared houses (HMOs). Comments to Croydon Council close on Friday 18 December 2026.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2A Addiscombe Avenue: comment by 18 December">
+<meta property="og:description" content="A new application would turn the whole plot into shared houses (HMOs). Here is what's proposed and how to comment in about 5 minutes.">
+<meta property="og:url" content="https://tomasztomczyk.com/addiscombe-avenue/">
+<meta name="theme-color" content="#F3D34A">
+<link rel="preload" href="/addiscombe-avenue/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "Atkinson";
+  src: url("/addiscombe-avenue/atkinson.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Palette from the street: slate roofs, privet hedges, the yellow of a
+   council site notice cable-tied to a lamp post. */
+:root {
+  --paper: #F7F8F6;
+  --card: #FFFFFF;
+  --ink: #1D2930;
+  --muted: #56646C;
+  --rule: #D7DEDB;
+  --privet: #275746;
+  --privet-ink: #FFFFFF;
+  --notice: #F3D34A;
+  --notice-ink: #1D2930;
+  --refused: #A3442F;
+  --granted: #2F7A5B;
+  --appeal: #6B5BA8;
+  --focus: #1B66C9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #151C20;
+    --card: #1C252A;
+    --ink: #E7ECEA;
+    --muted: #A2AFB5;
+    --rule: #2E3A40;
+    --privet: #7CC4A4;
+    --privet-ink: #0F1A16;
+    --refused: #E58B76;
+    --granted: #7CC4A4;
+    --appeal: #B3A6EE;
+    --focus: #7FB2FF;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Atkinson", system-ui, sans-serif;
+  font-size: 1.1875rem;          /* 19px: readable for every age on the road */
+  line-height: 1.6;
+  font-feature-settings: "tnum" 0;
+}
+.wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+
+a { color: var(--privet); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2 { font-weight: 800; letter-spacing: -0.015em; line-height: 1.15; }
+h1 { font-size: clamp(2.125rem, 6.5vw, 3.125rem); margin: 0 0 1.25rem; text-wrap: balance; }
+h2 { font-size: 1.5rem; margin: 0 0 1rem; }
+p { margin: 0 0 1rem; }
+strong { font-weight: 700; }
+
+/* ---------- Hero ---------- */
+header { padding: 3.5rem 0 1rem; }
+.where { color: var(--muted); font-weight: 600; margin-bottom: 0.75rem; }
+.lede { font-size: 1.25rem; max-width: 34rem; }
+
+/* The site notice: the one loud thing on the page. */
+.notice {
+  position: relative;
+  margin: 2.25rem 0 0;
+  background: var(--notice);
+  color: var(--notice-ink);
+  padding: 1.75rem 1.5rem 1.5rem;
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 14px 30px -18px rgba(60,48,0,.55);
+  transform: rotate(-0.6deg);
+}
+.notice::before, .notice::after {           /* cable ties */
+  content: "";
+  position: absolute; top: -7px;
+  width: 34px; height: 14px;
+  background: #23282B;
+  border-radius: 3px;
+}
+.notice::before { left: 22%; }
+.notice::after { right: 22%; }
+.notice-inner { transform: rotate(0.6deg); }
+.notice .close-label { font-weight: 700; font-size: 1.125rem; margin: 0; }
+.notice .date {
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin: 0.1rem 0 0.75rem;
+}
+.notice .left {
+  display: inline-block;
+  background: var(--notice-ink);
+  color: var(--notice);
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 2px;
+  margin: 0 0 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.notice .left:empty { display: none; }
+.notice .ref { margin: 0 0 1.25rem; }
+
+.btn {
+  display: inline-block;
+  background: var(--notice-ink);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.125rem;
+  padding: 0.85rem 1.35rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.btn:hover { background: #000; }
+.btn.green { background: var(--privet); color: var(--privet-ink); }
+.btn.green:hover { filter: brightness(1.08); }
+.after { font-size: 1rem; margin: 0.75rem 0 0; }
+
+/* ---------- Sections ---------- */
+section { padding: 3rem 0 0.5rem; }
+section + section { border-top: 1px solid var(--rule); margin-top: 1.5rem; }
+
+.reasons { list-style: none; margin: 0; padding: 0; }
+.reasons li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
+.reasons li:last-child { border-bottom: 0; }
+.reasons strong { display: block; }
+
+.steps { list-style: none; counter-reset: step; margin: 1.5rem 0; padding: 0; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 0 0 1.25rem 3.25rem;
+  min-height: 2.25rem;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: -0.05rem;
+  width: 2.25rem; height: 2.25rem;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--privet); color: var(--privet-ink);
+  font-weight: 800;
+}
+.aside {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  margin: 1.75rem 0 0;
+  font-size: 1.0625rem;
+}
+.aside p:last-child { margin: 0; }
+
+.twelve {
+  display: flex; gap: 1.25rem; align-items: center;
+  margin: 0 0 1.25rem;
+}
+.twelve .n {
+  font-size: 4.5rem; font-weight: 800; line-height: 0.9;
+  letter-spacing: -0.04em; color: var(--privet);
+}
+.twelve p { margin: 0; font-weight: 600; font-size: 1.25rem; line-height: 1.35; }
+
+/* ---------- Timeline ---------- */
+.timeline { list-style: none; margin: 2rem 0 1.5rem; padding: 0; position: relative; }
+.timeline::before {
+  content: ""; position: absolute;
+  left: 0.4rem; top: 0.6rem; bottom: 0.6rem;
+  width: 2px; background: var(--rule);
+}
+.timeline > li { position: relative; padding: 0 0 1.6rem 2.1rem; }
+.timeline > li::before {
+  content: ""; position: absolute; left: 0; top: 0.45rem;
+  width: 0.9rem; height: 0.9rem; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--muted);
+}
+.timeline .when { font-weight: 700; }
+.timeline .what { margin: 0.1rem 0 0.35rem; }
+.timeline .refs { color: var(--muted); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.outcomes { list-style: none; padding: 0; margin: 0.25rem 0 0; font-size: 1rem; }
+.outcomes li { padding-left: 1.1rem; position: relative; }
+.outcomes li::before {
+  content: ""; position: absolute; left: 0; top: 0.55em;
+  width: 0.55rem; height: 0.55rem; border-radius: 50%;
+}
+.o-refused::before { background: var(--refused); }
+.o-granted::before { background: var(--granted); }
+.o-appeal::before { background: var(--appeal); }
+.outcomes .o-refused b { color: var(--refused); }
+.outcomes .o-granted b { color: var(--granted); }
+.outcomes .o-appeal b { color: var(--appeal); }
+
+.timeline > li.now::before { background: var(--notice); border-color: var(--notice-ink); width: 1.1rem; height: 1.1rem; left: -0.1rem; }
+@media (prefers-color-scheme: dark) { .timeline > li.now::before { border-color: var(--notice); } }
+.timeline > li.now .card {
+  background: var(--notice); color: var(--notice-ink);
+  padding: 1rem 1.1rem; border-radius: 3px; margin-top: -0.6rem;
+}
+.timeline > li.now .refs { color: inherit; }
+
+/* ---------- Footer ---------- */
+.contact { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-top: 1.25rem; }
+.share {
+  font: inherit; font-weight: 700; font-size: 1.0625rem;
+  background: transparent; color: var(--privet);
+  border: 2px solid currentColor; border-radius: 4px;
+  padding: 0.6rem 1.1rem; cursor: pointer;
+}
+.share:hover { background: color-mix(in srgb, var(--privet) 10%, transparent); }
+footer {
+  margin-top: 3.5rem; padding: 1.5rem 0 3rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted); font-size: 0.9375rem;
+}
+
+@media (max-width: 30rem) {
+  body { font-size: 1.125rem; }
+  header { padding-top: 2.25rem; }
+  .notice { padding: 1.5rem 1.15rem 1.25rem; transform: rotate(-0.4deg); }
+  .btn { display: block; text-align: center; }
+  .twelve .n { font-size: 3.5rem; }
+}
+@media print {
+  .notice { transform: none; box-shadow: none; border: 2px solid #000; }
+  .notice::before, .notice::after, .share { display: none; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <p class="where">Addiscombe Avenue, Croydon</p>
+  <h1>A new plan would turn 2A Addiscombe Avenue into shared houses only</h1>
+  <p class="lede">Hi, I'm Tomasz and I live on the road. An application has gone in to replace the house at 2A with three buildings of shared housing (HMOs). If you'd like to have your say, here's what's proposed and how to comment.</p>
+
+  <div class="notice" role="region" aria-labelledby="deadline">
+    <div class="notice-inner">
+      <p class="close-label" id="deadline">Comments close</p>
+      <p class="date">Friday 18&nbsp;December</p>
+      <p class="left" id="days-left"></p>
+      <p class="ref">Application <strong>26/03124/OUT</strong>, Croydon Council. It takes about 5 minutes.</p>
+      <a class="btn" href="https://publicaccess3.croydon.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=TO11CBJL0DS00">Comment on the application</a>
+    </div>
+  </div>
+</header>
+
+<section aria-labelledby="proposed">
+  <h2 id="proposed">What's proposed</h2>
+  <p>The existing house and garage would be knocked down. In their place: three new buildings with rooms in the roof, a pair of semi-detached buildings and one detached building. <strong>All three would be shared houses.</strong></p>
+  <p>The last scheme approved for this plot still had four family houses in it. This one has none.</p>
+</section>
+
+<section aria-labelledby="matters">
+  <h2 id="matters">Why it matters to the area</h2>
+  <ul class="reasons">
+    <li><strong>Family housing</strong>The whole plot would go to shared housing. Croydon's Local Plan (policy SP2.7) aims to keep a mix of homes, including family homes.</li>
+    <li><strong>Size</strong>Three large buildings on one plot, and the number of people allowed has crept up with each scheme. In October the biggest building went from 6 to 8 occupants.</li>
+    <li><strong>Parking</strong>The scheme has no parking, and our roads have no controlled parking zone, so extra cars end up on the street.</li>
+    <li><strong>Noise, bins and bikes</strong>Refuse and cycle storage, and day-to-day noise, for a lot more people on a small site.</li>
+    <li><strong>Flooding</strong>The council's own map shows surface water flood risk around the site.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">How to comment</h2>
+  <p>It takes about 5 minutes. You don't need to be an expert.</p>
+  <ol class="steps">
+    <li>Open <a href="https://publicaccess3.croydon.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=TO11CBJL0DS00">26/03124/OUT on Croydon's planning site</a>.</li>
+    <li>Choose <strong>Make a comment</strong> and say you <strong>object</strong>.</li>
+    <li>Write a few sentences in your own words, and tick the reasons that apply.</li>
+  </ol>
+  <a class="btn green" href="https://publicaccess3.croydon.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=TO11CBJL0DS00">Comment on the application</a>
+  <p class="after">Your comment, name and address will be public on the council's site.</p>
+
+  <div class="aside">
+    <p><strong>What the council will count.</strong> Planning reasons, like the ones above, or how it would affect your home, your street or parking. Views about tenants, or about house prices, won't be taken into account.</p>
+    <p>Identical letters count for less, so your own words work best, even if it's just two sentences.</p>
+  </div>
+</section>
+
+<section aria-labelledby="twelve">
+  <h2 id="twelve">Why every comment matters</h2>
+  <div class="twelve">
+    <span class="n" aria-hidden="true">12</span>
+    <p>objections from Croydon addresses can send this to a public committee.</p>
+  </div>
+  <p>Under the council's rules, if officers recommend approval and at least 12 separate, reasoned objections come from Croydon addresses before the deadline, the application should go to the planning committee. Councillors then decide in public, instead of officers deciding alone. Ward councillors can also ask for that.</p>
+  <p>The rules are in the council's <a href="https://democracy.croydon.gov.uk/documents/s40966/Part%204K%20Planning%20and%20Planning%20Sub%20Committee%20Procedure.pdf">planning committee procedure</a> (PDF).</p>
+</section>
+
+<section aria-labelledby="history">
+  <h2 id="history">Thirteen applications since 2021</h2>
+  <p>The proposals for this plot have swung between family houses and flats. The recent ones added shared houses. This is the first to make the whole plot shared housing.</p>
+
+  <ol class="timeline">
+    <li>
+      <div class="when">October 2021</div>
+      <div class="what">5 flats in one building</div>
+      <div class="refs">21/05397/FUL</div>
+      <ul class="outcomes"><li class="o-refused"><b>Refused</b> 22 April 2022</li></ul>
+    </li>
+    <li>
+      <div class="when">August 2022</div>
+      <div class="what">3 houses</div>
+      <div class="refs">22/03604/OUT</div>
+      <ul class="outcomes"><li class="o-refused"><b>Refused</b>, appeal dismissed 24 November 2023</li></ul>
+    </li>
+    <li>
+      <div class="when">December 2022</div>
+      <div class="what">5 flats</div>
+      <div class="refs">22/05264/FUL</div>
+      <ul class="outcomes"><li class="o-refused"><b>Refused</b> 6 April 2023, appeal dismissed 20 September 2024</li></ul>
+    </li>
+    <li>
+      <div class="when">March 2023</div>
+      <div class="what">1 house</div>
+      <div class="refs">23/01053/FUL</div>
+      <ul class="outcomes"><li class="o-granted"><b>Granted</b> 27 November 2023</li></ul>
+    </li>
+    <li>
+      <div class="when">December 2023</div>
+      <div class="what">Two applications: 3 houses, and 1 house</div>
+      <div class="refs">23/04515/OUT and 23/04548/OUT</div>
+      <ul class="outcomes">
+        <li class="o-granted">3 houses <b>granted</b> 9 February 2024</li>
+        <li class="o-refused">1 house <b>refused</b> 5 February 2024</li>
+      </ul>
+    </li>
+    <li>
+      <div class="when">March 2024</div>
+      <div class="what">4 houses</div>
+      <div class="refs">24/00821/OUT</div>
+      <ul class="outcomes"><li class="o-granted"><b>Granted</b> 28 June 2024</li></ul>
+    </li>
+    <li>
+      <div class="when">July 2024</div>
+      <div class="what">5 flats</div>
+      <div class="refs">24/02553/OUT</div>
+      <ul class="outcomes"><li class="o-refused"><b>Refused</b> 30 September 2024</li></ul>
+    </li>
+    <li>
+      <div class="when">October 2025</div>
+      <div class="what">Two applications: 4 houses with a 6-person HMO, and 2 pairs of small HMOs (up to 5 each) with 1 house</div>
+      <div class="refs">25/03326/OUT and 25/03325/OUT</div>
+      <ul class="outcomes">
+        <li class="o-refused">Both <b>refused</b> 22 December 2025, the first over parking, refuse and cycle storage, and noise</li>
+        <li class="o-appeal">Both <b>allowed on appeal</b>, the first on 24 July 2026</li>
+      </ul>
+    </li>
+    <li>
+      <div class="when">July 2026</div>
+      <div class="what">Two applications: 4 houses with an HMO for up to 8, and 4 houses</div>
+      <div class="refs">26/02161/OUT and 26/02162/OUT</div>
+      <ul class="outcomes"><li class="o-granted"><b>Granted</b> 19 and 23 October 2026</li></ul>
+    </li>
+    <li class="now">
+      <div class="card">
+        <div class="when">November 2026, open now</div>
+        <div class="what"><strong>Everything as shared houses:</strong> a pair of semi-detached buildings and one detached building</div>
+        <div class="refs">26/03124/OUT. Comments close 18 December.</div>
+      </div>
+    </li>
+  </ol>
+  <p class="after">From Croydon's planning portal and the Planning Inspectorate's appeal decisions, checked on 26 November 2026.</p>
+</section>
+
+<section aria-labelledby="questions">
+  <h2 id="questions">Questions?</h2>
+  <p>If you've never commented on a planning application before, I'm happy to help. Email me, or knock on my door.</p>
+  <div class="contact">
+    <a href="mailto:me@tomasztomczyk.com">me@tomasztomczyk.com</a>
+    <button class="share" type="button" id="share" hidden>Share with a neighbour</button>
+  </div>
+</section>
+
+<footer>
+  <p>This is my own view as a local resident, Tomasz Tomczyk. Facts are from the public planning record as of 26 November 2026, so check the <a href="https://publicaccess3.croydon.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=TO11CBJL0DS00">council's page</a> for updates.</p>
+</footer>
+
+</main>
+
+<script>
+(function () {
+  // Comments are accepted through the end of 18 December, UK time (GMT in December).
+  var close = Date.UTC(2026, 11, 19, 0, 0, 0);
+  var el = document.getElementById("days-left");
+  var now = Date.now();
+  var daysLeft = Math.ceil((close - now) / 86400000) - 1;
+  if (now >= close) {
+    document.getElementById("deadline").textContent = "Comments closed on";
+    el.textContent = "Check the council's page for the decision";
+  } else if (daysLeft <= 0) {
+    el.textContent = "Last day today";
+  } else if (daysLeft === 1) {
+    el.textContent = "Closes tomorrow";
+  } else {
+    el.textContent = daysLeft + " days left";
+  }
+
+  var btn = document.getElementById("share");
+  var url = "https://tomasztomczyk.com/addiscombe-avenue/";
+  btn.hidden = false;
+  if (!navigator.share) btn.textContent = "Copy link to this page";
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).catch(function () {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(function () {
+        btn.textContent = "Link copied";
+        setTimeout(function () { btn.textContent = "Copy link to this page"; }, 2500);
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>
