@@ -141,6 +141,17 @@ header { padding: 3.5rem 0 1rem; }
 section { padding: 3rem 0 0.5rem; }
 section + section { border-top: 1px solid var(--rule); margin-top: 1.5rem; }
 
+.photo { margin: 0 0 1.5rem; }
+.photo img {
+  display: block; width: 100%; height: auto;
+  border-radius: 4px; background: var(--rule);
+}
+.photo figcaption { color: var(--muted); font-size: 0.9375rem; margin-top: 0.5rem; }
+@media (max-width: 30rem) {
+  .photo { margin-left: -1.25rem; margin-right: -1.25rem; }
+  .photo img { border-radius: 0; }
+  .photo figcaption { padding: 0 1.25rem; }
+}
 .reasons { list-style: none; margin: 0; padding: 0; }
 .reasons li { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
 .reasons li:last-child { border-bottom: 0; }
@@ -268,6 +279,14 @@ footer {
 
 <section aria-labelledby="proposed">
   <h2 id="proposed">What's proposed</h2>
+  <figure class="photo">
+    <img src="/addiscombe-avenue/site-800.webp"
+         srcset="/addiscombe-avenue/site-800.webp 800w, /addiscombe-avenue/site-1400.webp 1400w"
+         sizes="(min-width: 42rem) 40rem, 100vw"
+         width="800" height="730" loading="lazy" decoding="async"
+         alt="2A Addiscombe Avenue from the street: a white detached house with a red-tiled bay behind a tall black fence, and a long driveway leading back to a garage.">
+    <figcaption>2A Addiscombe Avenue today. Image: Google Street View.</figcaption>
+  </figure>
   <p>The existing house and garage would be knocked down. In their place: three new buildings with rooms in the roof, a pair of semi-detached buildings and one detached building. <strong>All three would be shared houses.</strong></p>
   <p>The last scheme approved for this plot still had four family houses in it. This one has none.</p>
 </section>
@@ -277,6 +296,7 @@ footer {
   <ul class="reasons">
     <li><strong>Family housing</strong>The whole plot would go to shared housing. Croydon's Local Plan (policy SP2.7) aims to keep a mix of homes, including family homes.</li>
     <li><strong>Size</strong>Three large buildings on one plot, and the number of people allowed has crept up with each scheme. In October the biggest building went from 6 to 8 occupants.</li>
+    <li><strong>Fewer people, but not like for like</strong>The application says this scheme would house fewer people than the one already approved. That comparison counts a family house and a shared house the same way, but a family's numbers include children. In a shared house every occupant is an adult living independently, each potentially with their own car, rubbish and bike to store, so a lower headcount can still mean more pressure on parking, bins and the street.</li>
     <li><strong>Parking</strong>The scheme has no parking, and our roads have no controlled parking zone, so extra cars end up on the street.</li>
     <li><strong>Noise, bins and bikes</strong>Refuse and cycle storage, and day-to-day noise, for a lot more people on a small site.</li>
     <li><strong>Flooding</strong>The council's own map shows surface water flood risk around the site.</li>
@@ -292,7 +312,7 @@ footer {
     <li>Write a few sentences in your own words, and tick the reasons that apply.</li>
   </ol>
   <a class="btn green" href="https://publicaccess3.croydon.gov.uk/online-applications/applicationDetails.do?activeTab=summary&amp;keyVal=TO11CBJL0DS00">Comment on the application</a>
-  <p class="after">Your comment, name and address will be public on the council's site.</p>
+  <p class="after">Your name and address will be shown on the council's site, but not your comment.</p>
 
   <div class="aside">
     <p><strong>What the council will count.</strong> Planning reasons, like the ones above, or how it would affect your home, your street or parking. Views about tenants, or about house prices, won't be taken into account.</p>
